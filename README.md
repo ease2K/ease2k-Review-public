@@ -1,5 +1,7 @@
 # ease2k-Review
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > [!NOTE]
 > **独立版已停止常规维护。** 本仓库保留点评系统的独立实现，供学习和参考。
 >
